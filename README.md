@@ -34,13 +34,24 @@ passing `inputs` into your modules as usual.
 ## Releases and updates
 
 Update your input with `nix flake update delta`, then rebuild your
-configuration. To select a particular release, pin the input to its tag:
+configuration. `delta`, `default`, and `latest` select the newest release.
 
-```nix
-inputs.delta.url = "github:zed-industries/delta-nix/v0.17.0";
+Every public stable release is listed in `releases.json` and exported as its
+own package. Select a particular release by its version:
+
+```sh
+nix run 'github:zed-industries/delta-nix#"0.28.3"'
 ```
 
-A release tag pins both the package definition and the binary version.
+```nix
+inputs.delta.packages.${pkgs.stdenv.hostPlatform.system}."0.28.3"
+```
+
+Each entry pins the official archive on `releases.delta.dev` to a fixed
+SHA-256 hash. New releases are appended automatically when they are published;
+existing entries never change. Older flake tags, such as
+`github:zed-industries/delta-nix/v0.17.0`, still pin both the package
+definition and that release's binaries.
 
 For standalone builds from a local checkout, update this flake's `nixpkgs`
 input with `nix flake update nixpkgs` and rebuild when upgrading the host

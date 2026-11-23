@@ -11,10 +11,18 @@
         "aarch64-linux"
       ];
       forAllSystems = nixpkgs.lib.genAttrs supportedSystems;
+      lib = nixpkgs.lib;
+      # Maps each stable version to its per-system archive URL and hash.
       releases = builtins.fromJSON (builtins.readFile ./releases.json);
-      # Pins published before the stable channel was renamed use `nightly`.
-      release = releases.stable or releases.nightly or null;
-      hasRelease = system: release != null && release.systems ? ${system};
+      releasesFor = system: lib.filterAttrs (_: release: release ? ${system}) releases;
+      latestVersionFor =
+        system:
+        lib.last (
+          builtins.sort (left: right: builtins.compareVersions left right < 0) (
+            builtins.attrNames (releasesFor system)
+          )
+        );
+      hasRelease = system: releasesFor system != { };
 
       runtimeLibsFor =
         pkgs: with pkgs; [
@@ -46,19 +54,16 @@
         ];
 
       mkDelta =
-        pkgs:
+        pkgs: version: asset:
         let
-          lib = pkgs.lib;
-          asset = release.systems.${pkgs.stdenv.hostPlatform.system};
           runtimeLibraryPath = lib.makeLibraryPath (runtimeLibsFor pkgs);
         in
         pkgs.stdenvNoCC.mkDerivation {
           pname = "delta";
-          version = release.version;
+          inherit version;
 
           src = pkgs.fetchurl {
-            url = "https://github.com/zed-industries/delta-nix/releases/download/${release.tag}/${asset.filename}";
-            inherit (asset) hash;
+            inherit (asset) url hash;
           };
 
           nativeBuildInputs = with pkgs; [
@@ -167,28 +172,33 @@
     {
       packages = forAllSystems (
         system:
-        nixpkgs.lib.optionalAttrs (hasRelease system) (
+        lib.optionalAttrs (hasRelease system) (
           let
             pkgs = import nixpkgs {
               inherit system;
               config.allowUnfree = true;
             };
-            delta = mkDelta pkgs;
+            releasePackages = lib.mapAttrs (
+              version: release: mkDelta pkgs version release.${system}
+            ) (releasesFor system);
+            delta = releasePackages.${latestVersionFor system};
           in
-          {
+          releasePackages
+          // {
             inherit delta;
             default = delta;
+            latest = delta;
           }
         )
       );
 
       apps = forAllSystems (
         system:
-        nixpkgs.lib.optionalAttrs (hasRelease system) (
+        lib.optionalAttrs (hasRelease system) (
           let
             delta = {
               type = "app";
-              program = nixpkgs.lib.getExe self.packages.${system}.delta;
+              program = lib.getExe self.packages.${system}.delta;
               meta.description = "Run Delta";
             };
           in
@@ -201,7 +211,7 @@
 
       checks = forAllSystems (
         system:
-        nixpkgs.lib.optionalAttrs (hasRelease system) {
+        lib.optionalAttrs (hasRelease system) {
           inherit (self.packages.${system}) delta;
         }
       );

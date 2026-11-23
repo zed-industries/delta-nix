@@ -1,16 +1,182 @@
 {
-  "stable": {
-    "tag": "v0.28.4",
-    "version": "0.28.4",
-    "systems": {
-      "x86_64-linux": {
-        "filename": "delta-linux-x86_64.tar.gz",
-        "hash": "sha256-n4oQQ7UXzq5QXrEncHVfegQju+l7VrruPCkBMBe7ygM="
-      },
-      "aarch64-linux": {
-        "filename": "delta-linux-aarch64.tar.gz",
-        "hash": "sha256-1bfbAopsd2jVas30xW0GVYI7SxzU3MLK/jS47iy5MD0="
-      }
+  "0.17.1": {
+    "aarch64-linux": {
+      "url": "https://releases.delta.dev/releases/stable/0.17.1/delta-linux-aarch64.tar.gz",
+      "hash": "sha256-ditjwwQiuBbkQHOFSO/6O0p5J+CrZSnfw6IcqT02+cQ="
+    },
+    "x86_64-linux": {
+      "url": "https://releases.delta.dev/releases/stable/0.17.1/delta-linux-x86_64.tar.gz",
+      "hash": "sha256-idFPrO5aFX6X9DFQ5AMvT3Rh2Un5LJGZxElgZCZT89A="
+    }
+  },
+  "0.18.0": {
+    "aarch64-linux": {
+      "url": "https://releases.delta.dev/releases/stable/0.18.0/delta-linux-aarch64.tar.gz",
+      "hash": "sha256-HYL/ulQPs2JXPM/V1ANlgfnzlrEdd1QWnqAAdygM8f8="
+    },
+    "x86_64-linux": {
+      "url": "https://releases.delta.dev/releases/stable/0.18.0/delta-linux-x86_64.tar.gz",
+      "hash": "sha256-CzTdL6NrOyWmu2bKo99dsA9v6idHF8SVAydwmieNfVQ="
+    }
+  },
+  "0.18.1": {
+    "aarch64-linux": {
+      "url": "https://releases.delta.dev/releases/stable/0.18.1/delta-linux-aarch64.tar.gz",
+      "hash": "sha256-fQxdl4GlrbCr7W+VC1OIlIgIhsNiKOChqDZOlL3gLNA="
+    },
+    "x86_64-linux": {
+      "url": "https://releases.delta.dev/releases/stable/0.18.1/delta-linux-x86_64.tar.gz",
+      "hash": "sha256-Tk3yHpiegTfPtCQCrLsmxXTeIaD3YW0xFuv6SNdcpxg="
+    }
+  },
+  "0.18.2": {
+    "aarch64-linux": {
+      "url": "https://releases.delta.dev/releases/stable/0.18.2/delta-linux-aarch64.tar.gz",
+      "hash": "sha256-IIcZ1pxX601kbKGke+bOfNrU0SK54Y1TH2v/PCn1o40="
+    },
+    "x86_64-linux": {
+      "url": "https://releases.delta.dev/releases/stable/0.18.2/delta-linux-x86_64.tar.gz",
+      "hash": "sha256-mFLa72HrJZ8fTxlji/XwyfAyM4KCfuF+dG35PuXtTxQ="
+    }
+  },
+  "0.19.0": {
+    "aarch64-linux": {
+      "url": "https://releases.delta.dev/releases/stable/0.19.0/delta-linux-aarch64.tar.gz",
+      "hash": "sha256-ezx29zM2ubex61qpI57Sz5to75FJHgkRVgwXpT+aOTs="
+    },
+    "x86_64-linux": {
+      "url": "https://releases.delta.dev/releases/stable/0.19.0/delta-linux-x86_64.tar.gz",
+      "hash": "sha256-4sMpGQkUsXDmros7pAkcTO2QogijYQXvZInBYi3tRnA="
+    }
+  },
+  "0.19.1": {
+    "aarch64-linux": {
+      "url": "https://releases.delta.dev/releases/stable/0.19.1/delta-linux-aarch64.tar.gz",
+      "hash": "sha256-8Us+XooRMr+3KfjXuFSIA2gggO+GHjLXn7DVpMQSSp4="
+    },
+    "x86_64-linux": {
+      "url": "https://releases.delta.dev/releases/stable/0.19.1/delta-linux-x86_64.tar.gz",
+      "hash": "sha256-zYVMcuavw1DdEEtO3XpVYXtUQOv4U6Oj5H1Sj1ikpi8="
+    }
+  },
+  "0.19.2": {
+    "aarch64-linux": {
+      "url": "https://releases.delta.dev/releases/stable/0.19.2/delta-linux-aarch64.tar.gz",
+      "hash": "sha256-IDlqZz/w+Z8AoumWhEAo8M9WqSOoBJEnaOxJi/ra2RI="
+    },
+    "x86_64-linux": {
+      "url": "https://releases.delta.dev/releases/stable/0.19.2/delta-linux-x86_64.tar.gz",
+      "hash": "sha256-gtSFnzH45o0DBx/vyx0N8cUQkvZwSc8lNcPlrQ0MIYI="
+    }
+  },
+  "0.20.0": {
+    "aarch64-linux": {
+      "url": "https://releases.delta.dev/releases/stable/0.20.0/delta-linux-aarch64.tar.gz",
+      "hash": "sha256-fFOvruhZ2ZXzRAmGXWWb5e1c1Auex/D4V0pVbL2XcLw="
+    },
+    "x86_64-linux": {
+      "url": "https://releases.delta.dev/releases/stable/0.20.0/delta-linux-x86_64.tar.gz",
+      "hash": "sha256-QaWtY3dtIfCBZEz0SRseAiDp2IlPHN+Vk4j7Jm8++So="
+    }
+  },
+  "0.20.1": {
+    "aarch64-linux": {
+      "url": "https://releases.delta.dev/releases/stable/0.20.1/delta-linux-aarch64.tar.gz",
+      "hash": "sha256-zhA5/m2bYOM8tpOpctPvH2JdojqDjWR8KrCNkKCPQ9w="
+    },
+    "x86_64-linux": {
+      "url": "https://releases.delta.dev/releases/stable/0.20.1/delta-linux-x86_64.tar.gz",
+      "hash": "sha256-97/XaIOQo5ni077fRErzfN2IK5jh5PjxFE1vK5Z7Oco="
+    }
+  },
+  "0.21.0": {
+    "aarch64-linux": {
+      "url": "https://releases.delta.dev/releases/stable/0.21.0/delta-linux-aarch64.tar.gz",
+      "hash": "sha256-e1Crq2tpJtrz3IeqNYwboeAC8Mq+fuBoBdMLUHMqaro="
+    },
+    "x86_64-linux": {
+      "url": "https://releases.delta.dev/releases/stable/0.21.0/delta-linux-x86_64.tar.gz",
+      "hash": "sha256-lN5oSycdw1n3AswiGcsB4/jR481noJ5zv3qay5CTXso="
+    }
+  },
+  "0.22.0": {
+    "aarch64-linux": {
+      "url": "https://releases.delta.dev/releases/stable/0.22.0/delta-linux-aarch64.tar.gz",
+      "hash": "sha256-TSLin29neIyTNfkX4oVt9F5pPRnP8Z6VvOH0PP8DjUE="
+    },
+    "x86_64-linux": {
+      "url": "https://releases.delta.dev/releases/stable/0.22.0/delta-linux-x86_64.tar.gz",
+      "hash": "sha256-eFNXRH+N9CQkTxF2pE9LLVAMmoOuAB+39MJf8CKclEQ="
+    }
+  },
+  "0.23.0": {
+    "aarch64-linux": {
+      "url": "https://releases.delta.dev/releases/stable/0.23.0/delta-linux-aarch64.tar.gz",
+      "hash": "sha256-AnW5zuHR0jkuO+YIhGuh13v/4iKq63H+/KtDqQqzod4="
+    },
+    "x86_64-linux": {
+      "url": "https://releases.delta.dev/releases/stable/0.23.0/delta-linux-x86_64.tar.gz",
+      "hash": "sha256-3j2W4+JAo0hq3+mZZbnJPfEjpP+HQjKMFAp1+jUuZcY="
+    }
+  },
+  "0.24.0": {
+    "aarch64-linux": {
+      "url": "https://releases.delta.dev/releases/stable/0.24.0/delta-linux-aarch64.tar.gz",
+      "hash": "sha256-hAlrlULIGkt7uBITDT2zktrCgGuhxP+MyeopC3jTVEg="
+    },
+    "x86_64-linux": {
+      "url": "https://releases.delta.dev/releases/stable/0.24.0/delta-linux-x86_64.tar.gz",
+      "hash": "sha256-nWmR0N0HG/mvxmLCGInfBqdFWZ678CqNUSq0EIkE71o="
+    }
+  },
+  "0.28.0": {
+    "aarch64-linux": {
+      "url": "https://releases.delta.dev/releases/stable/0.28.0/delta-linux-aarch64.tar.gz",
+      "hash": "sha256-2b/qGtLEXXTDPLIfb6ajI0kCukVxs2iODj1Y9UaKPkk="
+    },
+    "x86_64-linux": {
+      "url": "https://releases.delta.dev/releases/stable/0.28.0/delta-linux-x86_64.tar.gz",
+      "hash": "sha256-LryJftc5QdosIIaMnuX/PDcqXe3GHyOSbYfX0ZuhCBM="
+    }
+  },
+  "0.28.1": {
+    "aarch64-linux": {
+      "url": "https://releases.delta.dev/releases/stable/0.28.1/delta-linux-aarch64.tar.gz",
+      "hash": "sha256-I6Slm/n4So0rUN54iuCcilw6Jju/pSN+uiASN/d0sno="
+    },
+    "x86_64-linux": {
+      "url": "https://releases.delta.dev/releases/stable/0.28.1/delta-linux-x86_64.tar.gz",
+      "hash": "sha256-OUGDYw8EpZWEo5JisFUe00C/8P8f9lBtdw82v0WFGts="
+    }
+  },
+  "0.28.2": {
+    "aarch64-linux": {
+      "url": "https://releases.delta.dev/releases/stable/0.28.2/delta-linux-aarch64.tar.gz",
+      "hash": "sha256-VgtXG6xkfQeROoolGWVFCBGuLHQpoQm4vUAb/mtTVF0="
+    },
+    "x86_64-linux": {
+      "url": "https://releases.delta.dev/releases/stable/0.28.2/delta-linux-x86_64.tar.gz",
+      "hash": "sha256-sCTIsOq+ZHhC8OsrCreWYe24gPMmMmQH+9zv3vmDAJI="
+    }
+  },
+  "0.28.3": {
+    "aarch64-linux": {
+      "url": "https://releases.delta.dev/releases/stable/0.28.3/delta-linux-aarch64.tar.gz",
+      "hash": "sha256-gXiiipLok8+GRtQ0KHSqQqOHlsaaF1IPNJxfr8Xh3ww="
+    },
+    "x86_64-linux": {
+      "url": "https://releases.delta.dev/releases/stable/0.28.3/delta-linux-x86_64.tar.gz",
+      "hash": "sha256-K3tGJAZh9DY4TO6ADvtoFPhRmPaTelxbmfuBArnZTdM="
+    }
+  },
+  "0.28.4": {
+    "aarch64-linux": {
+      "url": "https://releases.delta.dev/releases/stable/0.28.4/delta-linux-aarch64.tar.gz",
+      "hash": "sha256-1bfbAopsd2jVas30xW0GVYI7SxzU3MLK/jS47iy5MD0="
+    },
+    "x86_64-linux": {
+      "url": "https://releases.delta.dev/releases/stable/0.28.4/delta-linux-x86_64.tar.gz",
+      "hash": "sha256-n4oQQ7UXzq5QXrEncHVfegQju+l7VrruPCkBMBe7ygM="
     }
   }
 }
