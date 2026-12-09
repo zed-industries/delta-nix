@@ -274,5 +274,15 @@
       "url": "https://releases.delta.dev/releases/stable/0.31.3/delta-linux-x86_64.tar.gz",
       "hash": "sha256-K6MjmdOk/LP9AqExp3UL1tuWQ3O5ZiHLrRUmdPYrVf8="
     }
+  },
+  "0.32.0": {
+    "x86_64-linux": {
+      "url": "https://releases.delta.dev/releases/stable/0.32.0/delta-linux-x86_64.tar.gz",
+      "hash": "sha256-8QqjGbgC7lQylUD2I2NJa5NZLtxwQnVqsoBcDLDqvMc="
+    },
+    "aarch64-linux": {
+      "url": "https://releases.delta.dev/releases/stable/0.32.0/delta-linux-aarch64.tar.gz",
+      "hash": "sha256-MBVzY3npbZna39jLdAPT+81WMjjr8RKbxpb3B2l5E6I="
+    }
   }
 }
